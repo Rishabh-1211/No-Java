@@ -1,4 +1,4 @@
-public class LabelledLoop {
+class LabelledLoop {
     public static void main(String[] args) {
 
         outerLoop:
